@@ -1,3 +1,10 @@
+// Double Take — The Twinlight Gallery, a spot-the-difference game: six hand-drawn
+// procedural scenes (market, harbor, forest camp, clock workshop, garden tea party,
+// lantern-lit night street), each painted twice on canvas with a shuffled set of
+// differences hiding in the twin. Click a difference in either picture to ring it;
+// the counter shows how many remain, wrong clicks cost five seconds, streaks earn
+// bonus points, and the hint lantern pulses near one secret at a time. This entry
+// point hands that game in, exactly as the starter's logic below prescribes.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
